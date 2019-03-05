@@ -1,0 +1,22 @@
+Please list variables you'd like to include below, preferably in order of columns found in the data. There can be deciphered using the data dictionary.
+
+borough\
+_1b\
+_1c\
+_1e\
+_1f\
+_3\
+_3b\
+_4a\
+_5\
+_6\
+_7a\
+_7b\
+_7c\
+_57a\
+_57b\
+_58\
+hhinc\
+sub\
+sba\
+year
