@@ -21,6 +21,9 @@ sub\
 sba\
 year
 
-Hi, i think it is necessary to add the physical conditions of the housing so I would like to add\
-d1 - d6
-e1 - e5
+Hi, i think it is necessary to add the physical conditions of the housing so I(Longhao) would like to add\
+_d1 to _d6\
+_e1 to _e5\
+_f1 to _f6\
+_g1 to _g6\
+to be continued
