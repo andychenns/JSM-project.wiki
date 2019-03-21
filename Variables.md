@@ -20,3 +20,7 @@ hhinc\
 sub\
 sba\
 year
+
+Hi, i think it is necessary to add the physical conditions of the housing so I would like to add\
+d1 - d6
+e1 - e5
