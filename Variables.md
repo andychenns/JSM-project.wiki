@@ -54,3 +54,13 @@ _29\
 Variables checked and try to create a smaller data frame with targeted variables only, which will be helpful for further analysis.
 
 to be continued
+
+In addition to what Janvi and Longhao put together, I am not very sure if we should include _35a and _35b - mice and cockroaches go into housing conditions as well. Also, we could have npr (Number of Persons recode) - this variable counts the total number of people in the house, not very sure of hcr (household composition recode) though.
+
+So, please look through:
+_35a
+_35b
+npr
+hcr
+
+and let me know if you all feel we should or should not include them.
