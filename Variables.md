@@ -66,6 +66,7 @@ hcr
 and let me know if you all feel we should or should not include them.
 
 Doug thinks that all these variables about the housing conditions should be included as well. We don't need them all but some of them are more important than others like _35a and _35b. 
+
 _34a
 _34b
 _35a
@@ -78,5 +79,6 @@ _37b
 _38
 _38a
 _38b
+
 Also do we want information about if tenant receives any housing assistance? There's some variables that touch on housing assistance but I think the most important one is _31a1 Federal Section 8 - program provides "tenant-based" rental assistance, so a tenant can move from one unit of at least minimum housing quality to another. Pays a large portion of the rents and utilities. 
 
