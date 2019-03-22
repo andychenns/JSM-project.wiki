@@ -26,4 +26,9 @@ _d1 to _d6\
 _e1 to _e5\
 _f1 to _f6\
 _g1 to _g6\
+
+
+(Si)Agree with Longhao.
+Variables checked and try to create a smaller data frame with targeted variables only, which will be helpful for further analysis.
+
 to be continued
